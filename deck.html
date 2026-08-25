@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khetify — 8-Slide PM Case Study Deck</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; color: #f8fafc; }
+    @media print {
+      body { background-color: #ffffff; color: #000000; }
+      .no-print { display: none !important; }
+      .slide-page { page-break-after: always; break-after: page; min-height: 100vh; border: none !important; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="p-4 sm:p-8 space-y-12">
+
+  <!-- Print Header Controls -->
+  <div className="no-print max-w-5xl mx-auto flex items-center justify-between bg-slate-800 p-4 rounded-2xl border border-slate-700">
+    <div>
+      <h1 className="text-xl font-extrabold text-white">Khetify — 8-Slide PM Case Study Deck</h1>
+      <p className="text-xs text-amber-400 font-semibold">Printable & PDF Export Version</p>
+    </div>
+    <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm shadow-lg flex items-center gap-2">
+      🖨️ Export / Save as PDF
+    </button>
+  </div>
+
+  <div className="max-w-5xl mx-auto space-y-12">
+
+    <!-- SLIDE 1 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">01 / 08 • THE PROBLEM</span>
+          <span class="text-emerald-300">India-first • Pilot: Odisha</span>
+        </div>
+        <h1 class="text-4xl font-extrabold">Khetify</h1>
+        <p class="text-lg font-bold text-[#F2A33C]">Get the farm work done.</p>
+        <h2 class="text-2xl font-extrabold leading-tight text-white pt-2">
+          "Getting farm work done on time is often harder than owning the farm equipment."
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div class="bg-emerald-950/80 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="font-bold text-[#F2A33C] block">01. Operation Need</span>
+          <p class="text-emerald-200">Farmers need machinery for only 2-3 days per crop cycle.</p>
+        </div>
+        <div class="bg-emerald-950/80 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="font-bold text-[#F2A33C] block">02. Seasonal Window</span>
+          <p class="text-emerald-200">Finding available machine/operator in monsoon is manual & chaotic.</p>
+        </div>
+        <div class="bg-emerald-950/80 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="font-bold text-[#F2A33C] block">03. Price & Arrival Friction</span>
+          <p class="text-emerald-200">Hidden charges & no-shows jeopardize seasonal crop yields.</p>
+        </div>
+      </div>
+
+      <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 text-xs font-semibold text-emerald-300">
+        CURRENT FLOW: FARM JOB → SEARCH VILLAGE → CALL 5+ OPERATORS → UNCERTAIN PRICE → UNCERTAIN AVAILABILITY → DELAYED WORK
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">02 / 08 • TARGET USER & PERSONA</span>
+          <span class="text-emerald-300">Job-First Product Principle</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"Start with the farmer, not the machine."</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-emerald-950 p-6 rounded-2xl border border-emerald-800 space-y-3">
+          <h3 class="text-xl font-extrabold text-white">Ramesh Kumar</h3>
+          <p class="text-xs text-emerald-300 font-semibold">42 yrs old • Rajgangpur, Sundargarh, Odisha</p>
+          <p class="text-xs text-emerald-200">2-Acre Paddy Farmer • Android User (Basic digital literacy)</p>
+          <ul class="text-xs space-y-1 text-emerald-200 pt-2 border-t border-emerald-800">
+            <li>✓ Timely farm operations before monsoon</li>
+            <li>✓ Predictable cost estimate upfront</li>
+            <li>✓ Reliable local operator who shows up</li>
+          </ul>
+        </div>
+
+        <div class="space-y-3 text-xs">
+          <div class="bg-rose-950/40 p-4 rounded-2xl border border-rose-900 text-rose-200 space-y-1">
+            <span class="font-extrabold text-rose-400 block">❌ DOES NOT CARE ABOUT:</span>
+            <p>Tractor HP • Machine model • Engine spec • Implement specs</p>
+          </div>
+          <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-700 text-emerald-100 space-y-1">
+            <span class="font-extrabold text-[#F2A33C] block">✓ ACTUALLY CARES ABOUT:</span>
+            <p>"What work needs to be done? When? Where? How much will it cost? Will the provider show up on time?"</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-3 bg-[#F2A33C]/10 border border-[#F2A33C]/30 text-[#F2A33C] text-xs font-bold text-center rounded-2xl">
+        💡 Product Principle: Hide machinery complexity behind the farmer's job.
+      </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">03 / 08 • FIELD RESEARCH & INSIGHTS</span>
+          <span class="text-emerald-300">Qualitative Insights</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"What the problem tells us"</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="text-lg font-bold text-[#F2A33C]">01</span>
+          <h4 class="font-bold text-white">Farmers Think in Jobs</h4>
+          <p class="text-emerald-300/80">"I need ploughing" is more natural than "I need a 45 HP tractor".</p>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="text-lg font-bold text-[#F2A33C]">02</span>
+          <h4 class="font-bold text-white">Reliability > Price</h4>
+          <p class="text-emerald-300/80">A cheaper no-show costs an entire day's crop cycle.</p>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="text-lg font-bold text-[#F2A33C]">03</span>
+          <h4 class="font-bold text-white">Price Transparency</h4>
+          <p class="text-emerald-300/80">Itemized total estimates unlock booking confidence.</p>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="text-lg font-bold text-[#F2A33C]">04</span>
+          <h4 class="font-bold text-white">Locality Matters</h4>
+          <p class="text-emerald-300/80">Services must match providers within 3-10 km radius.</p>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="text-lg font-bold text-[#F2A33C]">05</span>
+          <h4 class="font-bold text-white">Native Scripts</h4>
+          <p class="text-emerald-300/80">7 Indian languages + 1-tap phone auth remove adoption friction.</p>
+        </div>
+        <div class="bg-[#36513D] p-4 rounded-2xl border border-emerald-700 font-bold text-center flex items-center justify-center">
+          "These insights shaped the product architecture."
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">04 / 08 • PRODUCT STRATEGY</span>
+          <span class="text-emerald-300">Transformation</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"From equipment discovery to job completion"</h2>
+      </div>
+
+      <div class="space-y-4 text-xs font-bold">
+        <div class="bg-rose-950/40 p-4 rounded-2xl border border-rose-900 text-rose-300">
+          OLD: MACHINE → FIND OWNER → MANUAL NEGOTIATION → UNCERTAIN BOOKING
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border-2 border-[#F2A33C] text-white">
+          KHETIFY: FARM JOB → LOCATION → SUITABLE PROVIDERS → PRICE + RELIABILITY → BOOK & COMPLETE
+        </div>
+      </div>
+
+      <div class="bg-emerald-950 p-6 rounded-2xl border border-emerald-800 space-y-3 text-xs">
+        <p class="text-sm font-extrabold text-[#F2A33C] text-center">
+          Thesis: "Khetify should help farmers complete a farm job — not simply find a machine."
+        </p>
+        <div class="grid grid-cols-2 gap-4 text-emerald-200">
+          <div><strong>FOR FARMERS:</strong> "One simple way to get farm work done on time with price & arrival confidence."</div>
+          <div><strong>FOR PROVIDERS:</strong> "More discoverable, structured bookings and optimized route density."</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">05 / 08 • PRODUCT EXPERIENCE</span>
+          <span class="text-emerald-300">User Flow</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"Khetify turns a farm job into a simple booking"</h2>
+      </div>
+
+      <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 text-xs font-bold text-emerald-200 flex flex-wrap gap-2">
+        <span>1. Choose Job</span> → <span>2. Area</span> → <span>3. Slot</span> → <span>4. Location</span> → <span>5. Compare</span> → <span>6. Trust & Price</span> → <span>7. Request</span> → <span>8. Track</span> → <span>9. Confirm</span>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center text-xs">
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800">
+          <div class="font-bold text-white">🌾 Job Selection</div>
+          <span class="text-[10px] text-[#F2A33C]">Job-first entry point</span>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800">
+          <div class="font-bold text-white">⭐ 4.8 Rating • 96% On-Time</div>
+          <span class="text-[10px] text-[#F2A33C]">Reliability shown first</span>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800">
+          <div class="font-bold text-white">₹1,750 Total Estimate</div>
+          <span class="text-[10px] text-[#F2A33C]">Itemized total breakdown</span>
+        </div>
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800">
+          <div class="font-bold text-white">📍 2.8 km away</div>
+          <span class="text-[10px] text-[#F2A33C]">Location-driven matching</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">06 / 08 • PM PRODUCT DECISIONS</span>
+          <span class="text-emerald-300">Reasoning</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"Five decisions that define Khetify"</h2>
+      </div>
+
+      <div class="space-y-3 text-xs">
+        <div class="bg-emerald-950 p-3.5 rounded-2xl border border-emerald-800">
+          <strong class="text-[#F2A33C]">01 — JOB-FIRST SEARCH:</strong> Eliminates technical jargon barrier for smallholder farmers.
+        </div>
+        <div class="bg-emerald-950 p-3.5 rounded-2xl border border-emerald-800">
+          <strong class="text-[#F2A33C]">02 — TRUST BEFORE BOOKING:</strong> Shows verification, completed jobs & 96% on-time score before requesting.
+        </div>
+        <div class="bg-emerald-950 p-3.5 rounded-2xl border border-emerald-800">
+          <strong class="text-[#F2A33C]">03 — TRANSPARENT PRICE BREAKDOWN:</strong> Itemizes base rate, operator allowance & transport fee.
+        </div>
+        <div class="bg-emerald-950 p-3.5 rounded-2xl border border-emerald-800">
+          <strong class="text-[#F2A33C]">04 — LOCATION-FIRST MATCHING:</strong> Calculates dynamic provider distance relative to selected field coordinates.
+        </div>
+        <div class="bg-emerald-950 p-3.5 rounded-2xl border border-emerald-800">
+          <strong class="text-[#F2A33C]">05 — LOCAL BY DEFAULT:</strong> Supports 7 native script Indian languages + 1-tap phone auth.
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">07 / 08 • MVP SCOPE & HYPOTHESIS</span>
+          <span class="text-emerald-300">Validation</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"Built the smallest experience that tests the core hypothesis"</h2>
+      </div>
+
+      <div class="bg-emerald-950 p-4 rounded-2xl border border-amber-500/60 text-xs font-bold text-center">
+        HYPOTHESIS: "If farmers discover suitable providers through job-first search, transparent pricing and reliability signals, they will be confident booking farm services digitally."
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div class="bg-emerald-950 p-4 rounded-2xl border border-emerald-800 space-y-1">
+          <span class="font-bold text-emerald-400 block">✓ INCLUDED IN MVP:</span>
+          <p>Onboarding, 7 native scripts, +91 phone auth, farm location, job selection, reliability metrics, price breakdown, booking state machine & rating.</p>
+        </div>
+        <div class="bg-rose-950/40 p-4 rounded-2xl border border-rose-900 space-y-1">
+          <span class="font-bold text-rose-400 block">× DEFERRED OUT OF MVP:</span>
+          <p>Real payment gateways, hardware GPS telematics, SMS gateway APIs, land registry checks, AI dynamic matching algorithms.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8 -->
+    <div class="slide-page bg-[#273C2D] text-white p-8 sm:p-12 rounded-3xl border border-emerald-800 shadow-2xl space-y-8 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex justify-between border-b border-emerald-800 pb-3 text-xs font-bold">
+          <span class="text-[#F2A33C]">08 / 08 • METRICS & ROADMAP</span>
+          <span class="text-emerald-300">North Star</span>
+        </div>
+        <h2 class="text-3xl font-extrabold">"How I'd know Khetify is working"</h2>
+      </div>
+
+      <div class="bg-[#36513D] p-5 rounded-2xl border-2 border-[#F2A33C] text-center space-y-1">
+        <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#F2A33C]">NORTH STAR METRIC</span>
+        <h3 class="text-xl font-extrabold text-white">Successful farm jobs completed through Khetify</h3>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-center">
+        <div class="bg-emerald-950 p-3 rounded-xl border border-emerald-800 font-bold">Acquisition: Onboarding %</div>
+        <div class="bg-emerald-950 p-3 rounded-xl border border-emerald-800 font-bold">Activation: 1st Request %</div>
+        <div class="bg-emerald-950 p-3 rounded-xl border border-emerald-800 font-bold">Conversion: Booking Rate %</div>
+        <div class="bg-emerald-950 p-3 rounded-xl border border-emerald-800 font-bold">Retention: Repeat Booking %</div>
+      </div>
+
+      <div class="p-4 bg-emerald-950 rounded-2xl border border-emerald-800 text-xs text-emerald-200">
+        <strong>NEXT EXPERIMENTS:</strong> 1. On-time score impact on conversion • 2. Job-first vs equipment-first A/B test • 3. Pricing willingness-to-pay • 4. District supply density • 5. 50-farmer Odisha field pilot.
+      </div>
+
+      <div class="text-center text-xs font-extrabold text-[#F2A33C]">
+        "Build narrowly. Validate locally. Expand only when the marketplace works."
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
