@@ -1,0 +1,27 @@
+{
+  "short_name": "Khetify",
+  "name": "Khetify",
+  "description": "A simple way for Indian farmers to find reliable local machinery and operators for farm work.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./",
+  "background_color": "#F5F1EA",
+  "theme_color": "#36513D",
+  "display": "standalone",
+  "orientation": "portrait"
+}

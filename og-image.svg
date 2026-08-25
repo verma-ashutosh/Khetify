@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#273C2D" />
+  
+  <!-- Subtle Farmland Pattern -->
+  <path d="M-100 400 C 300 250, 800 600, 1300 350" stroke="#F2A33C" stroke-width="4" stroke-opacity="0.25" fill="none" />
+  <path d="M-100 500 C 300 350, 800 700, 1300 450" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.15" fill="none" />
+  <path d="M-100 600 C 300 450, 800 800, 1300 550" stroke="#F2A33C" stroke-width="4" stroke-opacity="0.25" fill="none" />
+
+  <!-- Logo Container Badge -->
+  <g transform="translate(180, 165)">
+    <rect width="300" height="300" rx="80" fill="#36513D" />
+    <!-- Vertical Trunk of 'K' -->
+    <rect x="72" y="60" width="42" height="180" rx="21" fill="#F2A33C" />
+    <!-- Top Branch of 'K' -->
+    <path d="M108 144 L198 66 C 207 58.5 222 64.5 222 76.5 V 82.5 C 222 88.5 219 94.5 213 99 L141 162 Z" fill="white" />
+    <!-- Bottom Branch of 'K' -->
+    <path d="M132 138 L210 210 C 217.5 216.9 222 223.5 222 229.5 V 232.5 C 222 243 210 247.5 201 240 L108 159 Z" fill="#F7BE6D" />
+  </g>
+
+  <!-- Typography Content -->
+  <g transform="translate(540, 240)">
+    <!-- Wordmark -->
+    <text x="0" y="60" font-family="Plus Jakarta Sans, system-ui, -apple-system, sans-serif" font-weight="800" font-size="105" fill="#FFFFFF" letter-spacing="-2">Khetify</text>
+
+    <!-- Tagline -->
+    <text x="0" y="135" font-family="Plus Jakarta Sans, system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" fill="#F2A33C">Get the farm work done.</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="195" font-family="Plus Jakarta Sans, system-ui, -apple-system, sans-serif" font-weight="500" font-size="28" fill="#EBF2EC" opacity="0.9">Farm-job services marketplace for Indian farmers</text>
+  </g>
+
+  <!-- Bottom India Badge -->
+  <g transform="translate(180, 520)">
+    <rect width="180" height="42" rx="12" fill="#F2A33C" />
+    <text x="90" y="28" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="20" fill="#273C2D" text-anchor="middle" letter-spacing="2">INDIA FIRST</text>
+  </g>
+</svg>
